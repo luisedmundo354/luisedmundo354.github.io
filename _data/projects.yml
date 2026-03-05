@@ -4,6 +4,8 @@
   description: "Meta-interpreter for legal reasoning on immigration cases."
   image: "/assets/images/projects/pia.png"
   links:
+    - label: "App"
+      url: "https://aao-cases-ui-app-041186de8e65.herokuapp.com/"
     - label: "PDF"
       url: "/assets/fol-derivation.pdf"
     - label: "Code"
