@@ -1,7 +1,7 @@
 - id: "meta-interpreter"
   title: "Proleg meta-interpreter"
   subtitle: "Legal reasoning + Prolog"
-  description: "Meta-interpreter for legal reasoning on immigration cases."
+  description: "MIRA: A Prolog Meta-Interpreter for Neuro-Symbolic Legal Reasoning on AAO Non-Precedent Decisions"
   image: "/assets/images/projects/pia.png"
   links:
     - label: "App"
