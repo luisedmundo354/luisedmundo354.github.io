@@ -3,13 +3,18 @@
   links:
     - label: "Paper"
       url: "https://ceur-ws.org/Vol-4166/paper9.pdf"
-- title: "Mining Legal Arguments in U.S. Corporate Law"
-  status: "Submitted to ARR"
+- title: "Mining Legal Arguments in U.S. Corporate Case Law"
+  status: "Findings of EMNLP 2026"
   links:
     - label: "Code"
       url: "https://github.com/luisedmundo354/detecting_arguments"
     - label: "Paper"
-      url: "/assets/detecting_and_completing_arguments.pdf"
+      url: "https://aclanthology.org/2026.findings-emnlp.1659/"
+- title: "DeonticBench: A Benchmark for Reasoning over Rules"
+  status: "AAAI 2027 main conference (accepted)"
+  links:
+    - label: "arXiv preprint"
+      url: "https://arxiv.org/abs/2604.04443"
 - title: "AAO non-precedent dataset + meta-interpreter for decision inference"
   status: "Ongoing"
   links:
