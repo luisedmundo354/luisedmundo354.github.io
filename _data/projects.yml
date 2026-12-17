@@ -1,3 +1,13 @@
+- id: "entail-lab"
+  title: "EntailLab"
+  subtitle: "Evidence annotation for legal reasoning"
+  description: "An annotation tool used in DeonticBench to compare extracted facts and verbalized rules with source texts. Reviewers link passages that support or contradict a claim and assess whether the evidence is sufficient to decide a case."
+  image: "/assets/images/projects/entail-lab.png"
+  image_alt: "EntailLab annotation linking an extracted fact to a contradictory source passage"
+  links:
+    - label: "Open app"
+      url: "https://deonticbench-annotations-314d9e7e9dc2.herokuapp.com/"
+
 - id: "meta-interpreter"
   title: "Proleg meta-interpreter"
   subtitle: "Legal reasoning + Prolog"

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Luis Brena – Publications"
+permalink: /publications/
 robots: "noindex, nofollow"
 sitemap: false
 ---

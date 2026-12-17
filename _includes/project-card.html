@@ -1,8 +1,9 @@
 {% assign project = include.project %}
+{% assign default_image_alt = project.title | append: " thumbnail" %}
 
 <article class="card project" id="project-{{ project.id }}">
   <div class="project-media">
-    <img src="{{ project.image | relative_url }}" alt="{{ project.title }} thumbnail" loading="lazy" decoding="async">
+    <img src="{{ project.image | relative_url }}" alt="{{ project.image_alt | default: default_image_alt | escape }}" loading="lazy" decoding="async">
   </div>
 
   <div class="project-body">

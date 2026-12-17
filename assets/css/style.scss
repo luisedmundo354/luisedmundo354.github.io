@@ -230,7 +230,8 @@ img {
     background: rgba(20, 173, 20, 0.08);
   }
 
-  &.active {
+  &.active,
+  &[aria-current="page"] {
     color: var(--link);
     border-color: rgba(20, 173, 20, 0.35);
     background: rgba(20, 173, 20, 0.08);
