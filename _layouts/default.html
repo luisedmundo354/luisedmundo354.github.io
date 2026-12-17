@@ -70,5 +70,8 @@
     </div>
 
     <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
+    {% if page.path == 'index.md' %}
+      <script src="{{ '/assets/js/background-particles.js' | relative_url }}" defer></script>
+    {% endif %}
   </body>
 </html>
