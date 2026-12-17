@@ -27,8 +27,8 @@
   description: "New argument scheme for passage classification + Corporate law dataset"
   image: "/assets/images/projects/chain-of-syllogisms-ui.png"
   links:
-    - label: "PDF"
-      url: "https://ceur-ws.org/Vol-4166/paper9.pdf"
+    - label: "Paper"
+      url: "https://aclanthology.org/2026.findings-emnlp.1659/"
 
 - id: "nmbr9"
   title: "Nmbr9"
