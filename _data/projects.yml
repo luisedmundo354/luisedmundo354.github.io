@@ -72,7 +72,8 @@
   title: "Adaptive Beamforming"
   subtitle: "Embedded audio"
   description: "Ported ST MEMS-mic beamforming libraries to STM32L476 + X-NUCLEO-CCA02M2."
-  image: "/assets/images/projects/beamforming.svg"
+  image: "https://raw.githubusercontent.com/Open-CMSIS-Pack/ST_NUCLEO-L476RG_BSP/033b0000b1a1c04b3c6f8d382f0c03ebb435781c/Images/nucleo-l476rg_large.png"
+  image_alt: "STMicroelectronics NUCLEO-L476RG development board"
   links:
     - label: "GitHub"
       url: "https://github.com/luisedmundo354/beam_forming"

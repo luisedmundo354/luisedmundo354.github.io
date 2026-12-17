@@ -388,6 +388,11 @@ img {
   display: block;
 }
 
+#project-beamforming .project-media img {
+  object-fit: contain;
+  padding: 12px;
+}
+
 .project-body {
   padding: 14px 14px 16px;
 }
