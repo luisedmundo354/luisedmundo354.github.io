@@ -15,5 +15,8 @@
     <a class="icon-btn" href="{{ p.cv_path | relative_url }}" aria-label="Download CV" title="Download CV">
       {% include icon.html name="file" class="icon" %}
     </a>
+    <a class="icon-btn" href="{{ p.links.scholar | escape }}" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">
+      {% include icon.html name="google-scholar" class="icon" %}
+    </a>
   </div>
 </div>
